@@ -1,0 +1,84 @@
+:root{
+  --burgundy:#800020;
+  --burgundy-dark:#5c0017;
+  --burgundy-soft:#93203a;
+  --offwhite:#faf6ee;
+  --offwhite-dim:#efe6d6;
+  --ok:#d9f2dc;
+  --bad:#f7d9dc;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--burgundy);color:var(--offwhite);
+  font-family:"Tajawal","Segoe UI","Noto Sans Arabic",Tahoma,sans-serif;direction:rtl;text-align:right;
+  line-height:1.8;font-size:18px;
+}
+a{color:var(--offwhite)}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 60px}
+header.top{position:sticky;top:0;z-index:5;background:var(--burgundy-dark);border-bottom:1px solid rgba(250,246,238,.25)}
+header.top .wrap{padding:10px 18px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+header.top .brand{font-weight:700;margin-left:auto;font-size:15px;opacity:.95}
+.btn,button{
+  font:inherit;cursor:pointer;border:none;border-radius:10px;
+  background:var(--offwhite);color:var(--burgundy);font-weight:600;
+  padding:10px 16px;text-decoration:none;display:inline-block;
+  transition:transform .08s ease, background .15s ease;
+}
+.btn:hover,button:hover{background:#fff}
+.btn:active,button:active{transform:scale(.98)}
+.navbtn{padding:6px 11px;font-size:14px;border-radius:8px}
+.navbtn.active{outline:2px solid var(--offwhite);outline-offset:2px}
+h1{font-size:30px;line-height:1.25;margin:18px 0 4px}
+h2{font-size:23px;margin:0 0 10px;line-height:1.3}
+h3{font-size:19px;margin:22px 0 8px}
+.ar{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Tahoma,sans-serif;direction:rtl;unicode-bidi:isolate;opacity:.92}
+.subtitle{font-size:20px;margin:0 0 18px}
+.topic{border-top:1px solid rgba(250,246,238,.3);padding-top:26px;margin-top:30px}
+.topic-num{font-size:14px;opacity:.75;font-weight:700}
+.box{background:rgba(0,0,0,.18);border-right:4px solid var(--offwhite);border-radius:8px;padding:12px 16px;margin:14px 0}
+.box b:first-child{display:block;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:16px}
+th,td{border:1px solid rgba(250,246,238,.35);padding:8px 10px;text-align:right;vertical-align:top}
+th{background:rgba(0,0,0,.2)}
+ul,ol{padding-right:24px;padding-left:0}
+li{margin:3px 0}
+.flow{font-family:ui-monospace,Menlo,Consolas,monospace;background:rgba(0,0,0,.2);padding:10px 12px;border-radius:8px;overflow-x:auto;white-space:nowrap;font-size:15px;direction:ltr;text-align:left}
+.flow.rtl{direction:rtl;text-align:right;font-family:inherit;font-weight:600}
+/* quizzes */
+.quiz{background:rgba(0,0,0,.16);border:1px solid rgba(250,246,238,.3);border-radius:14px;padding:16px;margin:22px 0}
+.quiz.big{border-width:2px}
+.quiz-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.quiz-head h3{margin:0}
+.score{font-weight:700}
+.q{margin:16px 0 4px;padding-top:12px;border-top:1px dashed rgba(250,246,238,.25)}
+.q:first-of-type{border-top:none;padding-top:0}
+.q p{margin:0 0 8px;font-weight:600}
+.opts{display:grid;gap:8px}
+.opt{text-align:right;font-weight:500;width:100%;padding:10px 14px;line-height:1.4}
+.opt.correct{background:var(--ok);box-shadow:inset 0 0 0 2px #2e7d32}
+.opt.wrong{background:var(--bad);box-shadow:inset 0 0 0 2px var(--burgundy);text-decoration:line-through}
+.opt.correct::after{content:"  ✓"}
+.opt.wrong::after{content:"  ✗"}
+.opt[disabled]{cursor:default}
+.opt[disabled]:not(.correct):not(.wrong){opacity:.7}
+.reset{margin-top:14px;font-size:14px;padding:7px 12px}
+.sa{margin:14px 0;padding-top:12px;border-top:1px dashed rgba(250,246,238,.25)}
+.sa p{margin:0 0 8px;font-weight:600}
+.sa textarea{width:100%;min-height:70px;border-radius:8px;border:none;padding:10px;font:inherit;background:var(--offwhite-dim);color:var(--burgundy)}
+.sa .answer{display:none;margin-top:8px}
+.sa.open .answer{display:block}
+.sa button{margin-top:6px;font-size:14px;padding:7px 12px}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:40px;flex-wrap:wrap}
+.pager .btn{padding:14px 22px;font-size:18px}
+.cards{display:grid;gap:12px;margin-top:20px}
+.cards a.btn{text-align:right;padding:16px 18px}
+.cards a.btn small{display:block;font-weight:500;opacity:.8}
+.toc{margin:10px 0 0}
+.toc a{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:600px){
+  body{font-size:16px}
+  h1{font-size:25px}
+  header.top .brand{width:100%}
+}
+.formula{background:rgba(0,0,0,.22);padding:8px 12px;border-radius:8px;margin:6px 0;font-weight:700}
